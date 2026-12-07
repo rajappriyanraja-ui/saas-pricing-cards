@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b14">
+  <meta name="description" content="Simple, transparent pricing for teams that want to move faster.">
+  <title>Plans & Pricing — Orbit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="page-shell">
+    <nav class="nav">
+      <a class="brand" href="#" aria-label="Orbit home"><span class="brand-mark">✳</span> orbit<span class="brand-dot">.</span></a>
+      <a class="nav-link" href="#plans">Explore plans <span aria-hidden="true">↗</span></a>
+    </nav>
+
+    <section class="hero" id="plans">
+      <div class="eyebrow"><span class="eyebrow-line"></span> PRICING THAT SCALES WITH YOU <span class="eyebrow-line"></span></div>
+      <h1>Less busywork.<br><span>More brilliant work.</span></h1>
+      <p class="hero-copy">Everything you need to turn big ideas into real momentum.<br class="desktop-break"> Start free, then grow at your own pace.</p>
+
+      <div class="billing-wrap" aria-label="Billing frequency">
+        <div class="billing-switch" role="group" aria-label="Choose billing period">
+          <button class="billing-option active" id="monthlyBtn" type="button" aria-pressed="true">Monthly</button>
+          <button class="billing-option" id="yearlyBtn" type="button" aria-pressed="false">Yearly <span class="save-pill">−20%</span></button>
+        </div>
+        <span class="billing-note">Save 20% with annual billing</span>
+      </div>
+    </section>
+
+    <section class="pricing-grid" aria-label="Pricing plans">
+      <article class="price-card">
+        <div class="plan-top"><div class="plan-icon starter-icon">↗</div><span class="plan-label">FOR THE CURIOUS</span></div>
+        <h2>Starter</h2><p class="plan-description">A little structure for your next big thing.</p>
+        <div class="price-line"><span class="currency">$</span><span class="price" data-monthly="0" data-yearly="0">0</span><span class="period">/ month</span></div>
+        <p class="billed">Free forever. No card required.</p>
+        <a class="plan-button button-light" href="mailto:hello@orbit.example?subject=Orbit%20Starter">Get started <span>→</span></a>
+        <div class="feature-heading">THE ESSENTIALS</div>
+        <ul class="features">
+          <li><span class="check">✓</span> Up to 3 active projects</li>
+          <li><span class="check">✓</span> Core workspace tools</li>
+          <li><span class="check">✓</span> 1 GB secure storage</li>
+          <li><span class="check">✓</span> Community support</li>
+        </ul>
+      </article>
+
+      <article class="price-card popular-card">
+        <div class="popular-ribbon">✦ MOST POPULAR</div>
+        <div class="plan-top"><div class="plan-icon pro-icon">✳</div><span class="plan-label">FOR THE BUILDERS</span></div>
+        <h2>Pro</h2><p class="plan-description">The full toolkit to make great things happen.</p>
+        <div class="price-line"><span class="currency">$</span><span class="price" data-monthly="19" data-yearly="15">19</span><span class="period">/ month</span></div>
+        <p class="billed" id="proBilled">Billed monthly</p>
+        <a class="plan-button button-primary" href="mailto:hello@orbit.example?subject=Orbit%20Pro">Start 14-day trial <span>→</span></a>
+        <div class="feature-heading">EVERYTHING IN STARTER, PLUS</div>
+        <ul class="features">
+          <li><span class="check">✓</span> Unlimited active projects</li>
+          <li><span class="check">✓</span> Advanced automation</li>
+          <li><span class="check">✓</span> 100 GB secure storage</li>
+          <li><span class="check">✓</span> Priority email support</li>
+          <li><span class="check">✓</span> Team collaboration</li>
+        </ul>
+      </article>
+
+      <article class="price-card">
+        <div class="plan-top"><div class="plan-icon team-icon">⌘</div><span class="plan-label">FOR THE BIG PICTURE</span></div>
+        <h2>Teams</h2><p class="plan-description">Bring your people and your plans together.</p>
+        <div class="price-line"><span class="currency">$</span><span class="price" data-monthly="49" data-yearly="39">49</span><span class="period">/ month</span></div>
+        <p class="billed" id="teamBilled">Per team, billed monthly</p>
+        <a class="plan-button button-light" href="mailto:hello@orbit.example?subject=Orbit%20Teams">Talk to our team <span>→</span></a>
+        <div class="feature-heading">EVERYTHING IN PRO, PLUS</div>
+        <ul class="features">
+          <li><span class="check">✓</span> Unlimited team members</li>
+          <li><span class="check">✓</span> Shared team workspaces</li>
+          <li><span class="check">✓</span> Advanced permissions</li>
+          <li><span class="check">✓</span> Dedicated success support</li>
+          <li><span class="check">✓</span> Custom onboarding</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="trust-row">
+      <div class="trust-item"><span class="trust-icon">◈</span><span><strong>No hidden fees</strong><small>What you see is what you pay.</small></span></div>
+      <div class="trust-item"><span class="trust-icon">↺</span><span><strong>Cancel anytime</strong><small>No awkward conversations.</small></span></div>
+      <div class="trust-item"><span class="trust-icon">♧</span><span><strong>Here to help</strong><small>Real humans, ready to assist.</small></span></div>
+    </section>
+    <footer><span>© 2026 Orbit Studio</span><span>Made for the work that matters.</span></footer>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
